@@ -1,0 +1,21 @@
+fastapi
+uvicorn[standard]
+sqlalchemy
+psycopg2-binary
+pydantic[email]
+pydantic-settings
+bcrypt
+python-jose[cryptography]
+python-multipart
+slowapi
+fastapi-mail
+cloudinary
+redis[asyncio]
+# Testing
+pytest
+pytest-asyncio
+pytest-cov
+httpx
+# Sphinx docs
+sphinx
+sphinx-autodoc-typehints
